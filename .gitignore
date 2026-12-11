@@ -1,0 +1,6 @@
+*.key
+local.properties
+build/
+node_modules/
+__pycache__/
+.env
